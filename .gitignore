@@ -1,0 +1,28 @@
+# 依赖目录
+node_modules/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# 配置文件
+.env
+*.token
+*.secret
+config.local.*
+
+# 日志
+*.log
+logs/
+
+# 输出文件
+output/
+*.jsonl
+cache/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
